@@ -1,5 +1,5 @@
 # Selamlar, ben Keepace! 👋
-
+![rem1](https://media.tenor.com/Mv6989TPgS4AAAAi/rem-re-zero.gif)
 ## 🚀 Hakkımda
 Ben **Bilişim Bölümü Ağ Teknisyenliği** alanında öğrenciyim. Ağ teknolojilerinin yanı sıra yazılım geliştirme süreçlerine de büyük bir tutku duyuyorum. Aktif olarak güçlü ve performanslı yazılımlar üretmek için çalışıyorum.
 
