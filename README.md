@@ -39,4 +39,4 @@ Eğer projelerim hakkında konuşmak veya ağ/yazılım dünyası üzerine fikir
 - 🌐 **Web Sitesi:** [arisnetwork.net](https://www.arisnetwork.com.tr)
 - 📧 **E-posta:** [keepace14@gmail.com](mailto:keepace14@gmail.com)
 
-![rem](https://tenor.com/tr/view/tipo-duro-le-da-la-bienvenida-a-su-equipo-a-charname-gif-26586529)
+![rem]([https://tenor.com/tr/view/tipo-duro-le-da-la-bienvenida-a-su-equipo-a-charname-gif-26586529](https://media1.tenor.com/m/OuB4BPTnUHkAAAAC/tipo-duro-le-da-la-bienvenida-a-su-equipo-a-charname.gif))
