@@ -1,5 +1,5 @@
 # Selamlar, ben Keepace! 👋
-![rem1](https://media.tenor.com/Mv6989TPgS4AAAAi/rem-re-zero.gif)
+![reze](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYm8zOW13MWR3aHphdGE1NHpueWQ1Zm43Yzk1dXpsMDgxYnltNnlhaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jJpvdg9NZeO5OojAAy/giphy.gif)
 ## 🚀 Hakkımda
 Ben **Bilişim Bölümü Ağ Teknisyenliği** alanında öğrenciyim. Ağ teknolojilerinin yanı sıra yazılım geliştirme süreçlerine de büyük bir tutku duyuyorum. Aktif olarak güçlü ve performanslı yazılımlar üretmek için çalışıyorum.
 
@@ -39,4 +39,4 @@ Eğer projelerim hakkında konuşmak veya ağ/yazılım dünyası üzerine fikir
 - 🌐 **Web Sitesi:** [arisnetwork.net](https://www.arisnetwork.com.tr)
 - 📧 **E-posta:** [keepace14@gmail.com](mailto:keepace14@gmail.com)
 
-![rem](https://media1.tenor.com/m/OuB4BPTnUHkAAAAC/tipo-duro-le-da-la-bienvenida-a-su-equipo-a-charname.gif)
+![rem](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2FhbDRzdzR6d3h6ZjVyeG41MW1ydzY5ZG4wN2F4aGtqdTY4a21qaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WAPRuyA86lDS7edoS6/giphy.gif)
